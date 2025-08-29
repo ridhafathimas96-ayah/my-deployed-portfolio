@@ -6,8 +6,8 @@ const Contact = () => {
     {
       icon: <Mail size={24} />,
       title: "Email",
-      content: "portfolio@example.com",
-      link: "mailto:portfolio@example.com"
+      content: "Rida@gmail.com",
+      link: "mailto:Rida@gmail.com"
     },
     {
       icon: <Phone size={24} />,
@@ -18,7 +18,7 @@ const Contact = () => {
     {
       icon: <MapPin size={24} />,
       title: "Location",
-      content: "San Francisco, CA",
+      content: "Bangalore, India",
       link: null
     }
   ]
@@ -27,17 +27,17 @@ const Contact = () => {
     {
       icon: <Github size={24} />,
       name: "GitHub",
-      url: "https://github.com/example"
+      url: "https://github.com/Rida"
     },
     {
       icon: <Linkedin size={24} />,
       name: "LinkedIn",
-      url: "https://linkedin.com/in/example"
+      url: "https://linkedin.com/in/Rida"
     },
     {
       icon: <Twitter size={24} />,
       name: "Twitter",
-      url: "https://twitter.com/example"
+      url: "https://twitter.com/Rida"
     }
   ]
 

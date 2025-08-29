@@ -3,8 +3,8 @@ import React from 'react'
 const Header = () => {
   return (
     <header className="header">
-      <h1>Portfolio Showcase</h1>
-      <p>Welcome to this amazing React application ready for deployment!</p>
+      <h1>Rida Fathima</h1>
+      <p>Full Stack Web Developer | Passionate about coding & design</p>
     </header>
   )
 }
